@@ -1,0 +1,54 @@
+<resources>
+    <style name="CalcNumButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/num_button</item>
+    </style>
+
+    <style name="CalcOpButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/op_button</item>
+    </style>
+
+    <style name="SciButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/num_button</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="MatrixCell">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">50dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@color/display_bg</item>
+        <item name="android:inputType">numberDecimal|numberSigned</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="StatButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/num_button</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

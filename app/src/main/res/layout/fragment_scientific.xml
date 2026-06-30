@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_bg">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter a number (angles in degrees)"
+        android:textColor="@color/white"
+        android:textColorHint="#888888"
+        android:inputType="numberDecimal|numberSigned"
+        android:background="@color/display_bg"
+        android:padding="14dp"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tvSciResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:padding="14dp"
+        android:textSize="22sp"
+        android:textColor="@color/white"
+        android:background="@color/display_bg"
+        android:text="Result: " />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Trigonometric" android:textColor="@color/white" android:textStyle="bold"
+        android:layout_marginTop="16dp" android:textSize="16sp"/>
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="3" android:layout_marginTop="6dp">
+        <Button android:id="@+id/btnSin" style="@style/SciButton" android:text="sin" />
+        <Button android:id="@+id/btnCos" style="@style/SciButton" android:text="cos" />
+        <Button android:id="@+id/btnTan" style="@style/SciButton" android:text="tan" />
+    </GridLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Hyperbolic" android:textColor="@color/white" android:textStyle="bold"
+        android:layout_marginTop="16dp" android:textSize="16sp"/>
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="3" android:layout_marginTop="6dp">
+        <Button android:id="@+id/btnSinh" style="@style/SciButton" android:text="sinh" />
+        <Button android:id="@+id/btnCosh" style="@style/SciButton" android:text="cosh" />
+        <Button android:id="@+id/btnTanh" style="@style/SciButton" android:text="tanh" />
+    </GridLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Other Functions" android:textColor="@color/white" android:textStyle="bold"
+        android:layout_marginTop="16dp" android:textSize="16sp"/>
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="3" android:layout_marginTop="6dp">
+        <Button android:id="@+id/btnSqrt" style="@style/SciButton" android:text="√x" />
+        <Button android:id="@+id/btnSquare" style="@style/SciButton" android:text="x²" />
+        <Button android:id="@+id/btnFactorial" style="@style/SciButton" android:text="x!" />
+        <Button android:id="@+id/btnLog" style="@style/SciButton" android:text="log" />
+        <Button android:id="@+id/btnLn" style="@style/SciButton" android:text="ln" />
+        <Button android:id="@+id/btnInverse" style="@style/SciButton" android:text="1/x" />
+    </GridLayout>
+
+</LinearLayout>
+</ScrollView>
